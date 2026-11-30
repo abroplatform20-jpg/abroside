@@ -1,21 +1,48 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
 <meta content="#f7f8f3" name="theme-color"/>
 <meta content="ABRO helps businesses and institutions build practical digital skills and social-impact solutions." name="description"/>
 <title>ABRO — Social Innovation & Digital Enterprise Platform</title>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="ABRO"/>
+<meta property="og:url" content="https://abroside.netlify.app/"/>
+<meta property="og:title" content="ABRO — Social Innovation &amp; Digital Enterprise Platform"/>
+<meta property="og:description" content="ABRO helps businesses and institutions build practical digital skills and social-impact solutions."/>
+<meta property="og:image" content="https://abroside.netlify.app/assets/abro-share.jpg"/>
+<meta property="og:image:type" content="image/jpeg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="The ABRO monogram: a white A with a lime-green triangle inside a dark badge."/>
+<meta name="twitter:card" content="summary_large_image"/>
 <link href="manifest.webmanifest" rel="manifest"/>
-<link href="icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/favicon-48.png" rel="icon" type="image/png" sizes="48x48"/>
+<link href="assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<script>
+(() => {
+  const root = document.documentElement;
+  const finish = () => {
+    window.clearTimeout(fallback);
+    root.classList.remove("is-loading");
+  };
+  const fallback = window.setTimeout(finish, 5000);
+  window.addEventListener("load", finish, { once: true });
+  root.classList.add("is-loading");
+})();
+</script>
 <link href="styles.css" rel="stylesheet"/>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer="" src="config.js"></script>
 <script defer="" src="app.js"></script>
 <script defer="" src="chat.js"></script>
 </head>
 <body>
+<div class="site-splash" aria-hidden="true">
+<img src="assets/abro-logo.webp" alt="" width="440" height="375" fetchpriority="high"/>
+</div>
 <header class="topbar">
 <a aria-label="ABRO home" class="brand" href="#"><span class="brand-mark">A</span><span>ABRO<small>Social Innovation &amp; Digital Enterprise Platform</small></span></a>
 <button aria-label="Open menu" class="menu-btn" id="menuBtn">☰</button>
