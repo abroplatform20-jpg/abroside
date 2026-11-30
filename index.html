@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<meta content="#f7f8f3" name="theme-color"/>
+<meta content="ABRO helps businesses and institutions build practical digital skills and social-impact solutions." name="description"/>
+<title>ABRO — Social Innovation & Digital Enterprise Platform</title>
+<link href="manifest.webmanifest" rel="manifest"/>
+<link href="icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="styles.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script defer="" src="app.js"></script>
+<script defer="" src="chat.js"></script>
+</head>
+<body>
+<header class="topbar">
+<a aria-label="ABRO home" class="brand" href="#"><span class="brand-mark">A</span><span>ABRO<small>Social Innovation &amp; Digital Enterprise Platform</small></span></a>
+<button aria-label="Open menu" class="menu-btn" id="menuBtn">☰</button>
+<nav id="nav">
+<a href="#pilot">Our pilot</a>
+<a href="#ideas">Explore ideas</a>
+<a href="#services">Business Solutions</a>
+<a href="#submit">Submit an idea</a>
+<a href="#abro-agent">ABRO Agent</a>
+<a href="#funding">Support ABRO</a>
+<button class="nav-admin" id="adminOpen">Admin</button>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">JUP — JUST YOUR PHONE</div>
+<h1>Digital solutions.<br/><em>Real-world impact.</em></h1>
+<p>ABRO works alongside businesses, institutions and communities to understand practical challenges, build digital capability and turn useful ideas into measurable improvements.</p>
+<div class="hero-actions">
+<a class="primary" href="#pilot">Explore the 90-day pilot <span>↗</span></a>
+<a class="secondary hero-secondary" href="#services">Business solutions</a>
+<button class="hero-secondary" data-open-ai type="button">Ask ABRO Agent</button>
+</div>
+<div class="hero-note">ABRO — Social Innovation and Digital Enterprise Platform</div>
+</div>
+<div class="hero-side">
+<div class="hero-side-label">OUR WORKING METHOD</div>
+<div class="hero-side-flow"><span>Understand</span><b>→</b><span>Train</span><b>→</b><span>Apply</span><b>→</b><span>Measure</span></div>
+<div class="hero-side-note">Practical learning. Useful change. Shared opportunity.</div>
+</div>
+</section>
+<div class="text-marquee" aria-label="ABRO's approach">
+<div class="marquee-track"><span>Digital skills into everyday practice</span><b>✳</b><span>Ideas into practical improvements</span><b>✳</b><span>Social innovation through partnership</span><b>✳</b><span>Digital skills into everyday practice</span><b>✳</b><span>Ideas into practical improvements</span><b>✳</b><span>Social innovation through partnership</span><b>✳</b></div>
+</div>
+<section class="section pilot-section" id="pilot">
+<div class="pilot-top">
+<div><div class="eyebrow">ABRO'S FIRST PRACTICAL PILOT</div><h2>Build capability.<br/><em>Prove the improvement.</em></h2></div>
+<span class="pilot-status">PILOT PARTNERS WANTED</span>
+</div>
+<p class="section-intro">ABRO is shaping a 90-day pilot with three Mekelle institutions. The aim is not to deliver training and walk away; it is to help people apply what they learn to a real work challenge and identify opportunities for wider social impact.</p>
+<div class="pilot-targets">
+<article><strong>3</strong><span>Mekelle institutions</span><small>Manufacturing · Producer/service · Retail</small></article>
+<article><strong>30+</strong><span>Staff trained</span><small>Practical digital skills and AI awareness</small></article>
+<article><strong>30+</strong><span>Digital improvements</span><small>One implemented improvement per participant</small></article>
+</div>
+<div class="pilot-process">
+<div class="pilot-step"><span>01</span><h3>Understand</h3><p>Walk through the organization's work, listen to staff and identify a specific operational need.</p></div>
+<div class="pilot-step"><span>02</span><h3>Train</h3><p>Build relevant skills in AI, digital communication, social media and collaboration.</p></div>
+<div class="pilot-step"><span>03</span><h3>Apply</h3><p>Each participant implements one practical digital improvement in their work.</p></div>
+<div class="pilot-step"><span>04</span><h3>Measure</h3><p>Review what changed, what was learned and which social-innovation opportunity emerged.</p></div>
+</div>
+<div class="pilot-outcome"><strong>What success should look like</strong><p>By the end of the pilot: three participating institutions, at least 30 staff trained, at least 30 implemented digital improvements, and each participant identifying one social-innovation or collaboration opportunity. These are targets, not completed results.</p></div>
+<div class="pilot-cta"><div><h3>Are you a business or institution in Mekelle?</h3><p>Let's begin with a conversation and a walk-through of your work.</p></div><a class="primary" href="#partnershipForm">Discuss pilot participation <span>↗</span></a></div>
+</section>
+<section class="section services-section" id="services">
+<div class="section-head">
+<div><div class="eyebrow">ABRO BUSINESS SOLUTIONS</div><h2>Turn challenges into practical work.</h2></div>
+<span class="service-status">SERVICE ENQUIRIES OPEN</span>
+</div>
+<p class="section-intro">ABRO is developing a practical service offer for businesses and institutions in Tigray. Tell us what you need; we'll review the request, discuss scope and capacity, and provide a proposal where there is a suitable fit.</p>
+<div class="service-grid">
+<article class="service-card">
+<div class="service-number">01 / BUSINESS</div>
+<h3>Business improvement support</h3>
+<p>Structured review of an operational or business challenge, with practical recommendations and a clear action plan.</p>
+<ul><li>Process and workflow review</li><li>Problem identification</li><li>Improvement recommendations</li></ul>
+<div class="service-price">Scope-based quotation</div>
+</article>
+<article class="service-card">
+<div class="service-number">02 / RESEARCH</div>
+<h3>Research and opportunity mapping</h3>
+<p>Focused research to help organizations understand a market, sector, customer need or local opportunity.</p>
+<ul><li>Market and customer research</li><li>Opportunity mapping</li><li>Findings and recommendations</li></ul>
+<div class="service-price">Scope-based quotation</div>
+</article>
+<article class="service-card">
+<div class="service-number">03 / DIGITAL</div>
+<h3>Digital presence and setup</h3>
+<p>Practical support to improve how a small business or initiative presents itself and communicates online.</p>
+<ul><li>Digital profile planning</li><li>Content and communication support</li><li>Basic digital workflow setup</li></ul>
+<div class="service-price">Scope-based quotation</div>
+</article>
+<article class="service-card">
+<div class="service-number">04 / TRAINING</div>
+<h3>Training and knowledge sessions</h3>
+<p>Focused learning sessions designed around a clearly defined topic, audience and expected outcome.</p>
+<ul><li>Digital skills and AI literacy</li><li>Business and innovation topics</li><li>Custom workshops by agreement</li></ul>
+<div class="service-price">Quoted per session or programme</div>
+</article>
+<article class="service-card">
+<div class="service-number">05 / INSTITUTIONS</div>
+<h3>Programme and partnership support</h3>
+<p>Support the planning and coordination of practical activities with institutions, businesses and community organizations.</p>
+<ul><li>Programme concept development</li><li>Innovation challenge planning</li><li>Activity coordination by agreement</li></ul>
+<div class="service-price">Project-based quotation</div>
+</article>
+<article class="service-card service-card-featured">
+<div class="service-number">06 / CUSTOM</div>
+<h3>Have a different challenge?</h3>
+<p>Not every problem fits a package. Describe the outcome you need and ABRO can assess whether a suitable response is possible.</p>
+<ul><li>Custom project scoping</li><li>Specialist collaboration where available</li><li>Transparent deliverables and costs</li></ul>
+<a class="service-inline-link" href="#service-enquiry">Describe your project ↗</a>
+</article>
+</div>
+<div class="pricing-note">
+<strong>How pricing works</strong>
+<p>Prices are not published as fixed rates yet. Each request will be assessed against its scope, time, specialist requirements, direct costs and deliverables. You will receive a written quotation before any work begins. Submitting an enquiry is free and does not create a contract or payment obligation.</p>
+</div>
+<div class="service-enquiry" id="service-enquiry">
+<div class="eyebrow">START A CONVERSATION</div>
+<h3>Request a service or project proposal</h3>
+<p class="section-intro">Give us enough information to understand the need. Please don't submit confidential business records or sensitive personal information at this stage.</p>
+<form class="form-card service-form" id="serviceRequestForm">
+<label>Your name
+          <input autocomplete="name" maxlength="120" minlength="2" name="customer_name" placeholder="Your name" required=""/>
+</label>
+<label>Business or organization <span class="optional">(optional)</span>
+<input maxlength="180" name="organization_name" placeholder="Business or organization name"/>
+</label>
+<label>Email address
+          <input autocomplete="email" maxlength="254" name="email" placeholder="name@example.com" required="" type="email"/>
+</label>
+<label>Phone number <span class="optional">(optional)</span>
+<input autocomplete="tel" maxlength="40" name="phone" placeholder="+251…" type="tel"/>
+</label>
+<label>What do you need?
+          <select name="service_type" required="">
+<option value="">Choose a service</option>
+<option>Business improvement support</option>
+<option>Research and opportunity mapping</option>
+<option>Digital presence and setup</option>
+<option>Training and knowledge sessions</option>
+<option>Programme and partnership support</option>
+<option>Custom project</option>
+</select>
+</label>
+<label>Estimated budget <span class="optional">(optional)</span>
+<select name="budget_range">
+<option value="">Not sure / Prefer to discuss</option>
+<option>Under ETB 5,000</option>
+<option>ETB 5,000–15,000</option>
+<option>ETB 15,001–50,000</option>
+<option>ETB 50,001–150,000</option>
+<option>Above ETB 150,000</option>
+<option>Institutional / To be determined</option>
+</select>
+</label>
+<label>Describe the challenge and expected result
+          <textarea maxlength="4000" minlength="30" name="project_description" placeholder="What problem are you trying to solve? What result would make this project useful?" required="" rows="6"></textarea>
+</label>
+<button class="primary submit-btn" type="submit">Send service enquiry <span>↗</span></button>
+<p aria-live="polite" class="message" id="serviceRequestMessage" role="status"></p>
+<p class="privacy-note">Your enquiry is private and will only be available to authorized ABRO administrators. Submission does not guarantee acceptance, service delivery, funding or a partnership. No payment is requested through this form.</p>
+</form>
+</div>
+</section>
+<section class="section" id="privacy">
+<div class="eyebrow">YOUR INFORMATION MATTERS</div>
+<h2>Privacy Policy</h2>
+<p class="section-intro">Last updated: 26 November 2026</p>
+<div class="funding-contact-card">
+<h3>1. Who we are</h3>
+<p>ABRO Social Innovation and Digital Enterprise Platform (ABRO) is an independent, individually operated digital initiative. Its purpose is to help people share ideas, discover opportunities and connect with potential collaborators.</p>
+<p>ABRO is currently not registered as a company, charity or nonprofit organization.</p>
+<p>Contact: <a href="mailto:abroplatform20@gmail.com">abroplatform20@gmail.com</a></p>
+</div>
+<div class="funding-contact-card">
+<h3>2. Information we collect</h3>
+<p>Depending on how you use ABRO, information you submit may include:</p>
+<ul>
+<li>Your name, if you choose to provide it with an idea, or as required by a service enquiry.</li>
+<li>Idea titles, categories and descriptions.</li>
+<li>Organization names and contact-person details.</li>
+<li>Email addresses, phone numbers and optional website addresses.</li>
+<li>Partnership types and proposal details.</li>
+<li>For business service enquiries: the service requested, an optional budget range, and your description of the challenge and expected result.</li>
+</ul>
+<p>Please do not submit passwords, financial account details, government identification numbers, confidential business records, trade secrets or sensitive personal information.</p>
+</div>
+<div class="funding-contact-card">
+<h3>3. How we use information</h3>
+<p>Submitted information may be used to:</p>
+<ul>
+<li>Review and moderate ideas before publication.</li>
+<li>Display approved ideas on the public platform.</li>
+<li>Review partnership and sponsorship proposals.</li>
+<li>Assess service enquiries, understand requested work, prepare quotations and contact you about a possible project.</li>
+<li>Contact you about a submission when contact details are provided.</li>
+<li>Maintain, protect and improve ABRO.</li>
+</ul>
+</div>
+<div class="funding-contact-card">
+<h3>4. Storage and service providers</h3>
+<p>ABRO uses third-party services, including Netlify for website hosting and Supabase for database and application services. The website also loads the Supabase JavaScript library from a content delivery network.</p>
+<p>These providers may process information as necessary to deliver their services. Their own privacy and security practices also apply.</p>
+</div>
+<div class="funding-contact-card">
+<h3>5. Public visibility</h3>
+<p>Ideas are reviewed before publication. If an idea is approved, its submitted content may be displayed publicly. Your name may also be displayed if you provide it with your submission.</p>
+<p>Partnership applications and business service enquiries are intended for private administrative review and are not designed for public display. Service enquiry details are available only to authorized ABRO administrators through the private administration area.</p>
+<p>Do not submit confidential information, trade secrets or material you do not want ABRO to receive. A service enquiry is not a contract and does not guarantee that ABRO can provide the requested service.</p>
+</div>
+<div class="funding-contact-card">
+<h3>6. Sharing information</h3>
+<p>ABRO does not sell personal information. Information may be processed by service providers that help operate the platform or disclosed where required by applicable law.</p>
+</div>
+<div class="funding-contact-card">
+<h3>7. Data protection and retention</h3>
+<p>Reasonable steps are taken to protect information, but no internet-based system can guarantee absolute security.</p>
+<p>Information may be retained for as long as reasonably necessary to operate the platform, manage submissions, maintain records or meet applicable legal requirements.</p>
+</div>
+<div class="funding-contact-card">
+<h3>8. Your requests</h3>
+<p>You may contact ABRO to request access to, correction of or deletion of information you submitted. Requests will be reviewed and handled where reasonably possible and legally permitted.</p>
+<p>Email: <a href="mailto:abroplatform20@gmail.com">abroplatform20@gmail.com</a></p>
+</div>
+<div class="funding-contact-card">
+<h3>9. Changes to this policy</h3>
+<p>This policy may be updated as ABRO develops. The latest version will be published on this page with its update date.</p>
+</div>
+</section><section class="section" id="guidelines">
+<div class="eyebrow">BUILD WITH RESPECT</div>
+<h2>Community Guidelines</h2>
+<p class="section-intro">Ideas deserve a fair opportunity. These guidelines help keep ABRO constructive, respectful and useful for everyone.</p>
+<div class="funding-contact-card">
+<h3>1. Originality and ownership</h3>
+<ul>
+<li>Submit ideas you created or have permission to share.</li>
+<li>Do not present another person's work as your own.</li>
+<li>Respect copyrights, trademarks and intellectual property.</li>
+<li>Give appropriate credit when using other people's work.</li>
+</ul>
+</div>
+<div class="funding-contact-card">
+<h3>2. Respectful participation</h3>
+<ul>
+<li>Treat other contributors with dignity.</li>
+<li>Disagree constructively and focus on ideas, not personal attacks.</li>
+<li>Do not harass, threaten, intimidate or target others.</li>
+<li>Avoid abusive, hateful or discriminatory content.</li>
+</ul>
+</div>
+<div class="funding-contact-card">
+<h3>3. Prohibited submissions</h3>
+<p>ABRO does not accept:</p>
+<ul>
+<li>Fraudulent or deliberately misleading proposals.</li>
+<li>Spam, repetitive submissions or deceptive promotions.</li>
+<li>Threats, harassment or hateful content.</li>
+<li>Content promoting violence or illegal activity.</li>
+<li>Malicious links, harmful software or attempts to compromise the platform.</li>
+<li>Content that violates another person's rights.</li>
+</ul>
+</div>
+<div class="funding-contact-card">
+<h3>4. Responsible collaboration</h3>
+<ul>
+<li>Do not misuse another person's contact information.</li>
+<li>Do not claim to represent ABRO without authorization.</li>
+<li>Do not promise funding, employment or investment on behalf of ABRO.</li>
+<li>Be honest about your experience, intentions and capabilities.</li>
+</ul>
+</div>
+<div class="funding-contact-card">
+<h3>5. Moderation</h3>
+<p>Ideas and partnership applications may be reviewed by ABRO administrators. Ideas are subject to review before public publication.</p>
+<p>ABRO may reject, hide or remove submissions that violate these guidelines. Repeated or serious misuse may result in restricted access to platform services.</p>
+</div>
+<div class="funding-contact-card">
+<h3>6. Report a concern</h3>
+<p>If you encounter inappropriate content, suspected misuse or a platform-related concern, contact us:</p>
+<p><a href="mailto:abroplatform20@gmail.com">abroplatform20@gmail.com</a></p>
+</div>
+<div class="funding-contact-card">
+<h3>7. Our commitment</h3>
+<p>We want ABRO to be a place where people can share ideas, learn from one another and explore meaningful opportunities without unnecessary barriers.</p>
+<p><strong>One idea can start something bigger.</strong></p>
+</div>
+</section><section class="section" id="about">
+<div class="about-intro-row">
+  <div class="about-intro-copy">
+    <div class="eyebrow">WHO WE ARE</div>
+    <h2>Ideas grow when we build together.</h2>
+    <p class="section-intro">
+      ABRO is an independent digital initiative created to give ideas,
+      creativity and collaboration a place to grow.
+    </p>
+  </div>
+  <figure class="founder-profile">
+    <img src="founder.jpg" alt="Kibrom Yemane Birhane, founder of ABRO" loading="lazy" />
+    <figcaption><strong>Kibrom Yemane Birhane</strong><span>Founder, ABRO</span></figcaption>
+  </figure>
+</div>
+<div class="funding-contact-card">
+<div class="funding-number">OUR STORY</div>
+<h3>It started with an idea.</h3>
+<p>
+        ABRO was founded on 25 June 2025 around a simple belief:
+        valuable ideas should not remain invisible simply because
+        someone lacks access, resources or connections.
+      </p>
+<p>
+        We began with a question: what if people could use the
+        technology already in their hands to share ideas, learn,
+        connect and explore new possibilities?
+      </p>
+<p>
+        That question became ABRO — a platform being developed
+        to bring people and ideas alongside one another.
+      </p>
+</div>
+<div class="funding-grid">
+<article class="funding-card">
+<div class="funding-number">01 / MISSION</div>
+<h3>Make ideas visible.</h3>
+<p>
+          To make idea-sharing, digital knowledge, collaboration
+          and opportunities more accessible, especially to people
+          with limited resources.
+        </p>
+</article>
+<article class="funding-card">
+<div class="funding-number">02 / VISION</div>
+<h3>A community of possibility.</h3>
+<p>
+          To help build a connected community where people can
+          discover ideas, learn from one another and explore
+          practical ways to turn promising thinking into action.
+        </p>
+</article>
+<article class="funding-card">
+<div class="funding-number">03 / PURPOSE</div>
+<h3>From thinking to doing.</h3>
+<p>
+          To create a starting point for people who have ideas
+          but need visibility, knowledge, collaboration or
+          connections to take their next step.
+        </p>
+</article>
+</div>
+<div class="funding-contact-card">
+<div class="funding-number">OUR VALUES</div>
+<h3>What guides ABRO</h3>
+<ul>
+<li><strong>Accessibility:</strong> Make participation simpler and more inclusive.</li>
+<li><strong>Originality:</strong> Respect creativity, ownership and new thinking.</li>
+<li><strong>Collaboration:</strong> Encourage people to learn and build together.</li>
+<li><strong>Transparency:</strong> Be honest about our work, limitations and intentions.</li>
+<li><strong>Responsibility:</strong> Use technology and information ethically.</li>
+<li><strong>Innovation:</strong> Stay curious, practical and open to better approaches.</li>
+</ul>
+</div>
+<div class="funding-contact-card">
+<div class="funding-number">OUR APPROACH</div>
+<h3>JUP — Just Your Phone.</h3>
+<p>
+        We believe access to opportunity should not depend entirely
+        on owning expensive equipment. ABRO aims to make its
+        digital experience lightweight, mobile-friendly and
+        accessible to people using ordinary smartphones.
+      </p>
+<p>
+        Technology is a tool. People and their ideas are the reason.
+      </p>
+</div>
+<div class="funding-contact-card">
+<div class="funding-number">WHERE WE STAND TODAY</div>
+<h3>An independent initiative, growing step by step.</h3>
+<p>
+        ABRO is currently operated as an individual, independent
+        project. It is not registered as a company, charity or
+        nonprofit organization.
+      </p>
+<p>
+        The platform is being developed progressively. We welcome
+        constructive ideas, collaboration, mentorship and
+        conversations with people and organizations who share
+        an interest in accessible innovation.
+      </p>
+<p>
+        Interested in building alongside us?
+        <a href="mailto:abroplatform20@gmail.com">Contact ABRO</a>.
+      </p>
+</div>
+</section><section class="section" id="ideas">
+<div class="section-head"><div><div class="eyebrow">THE COMMUNITY</div><h2>Ideas in the open</h2></div><span class="count" id="ideaCount">Loading…</span></div>
+<div class="filters">
+<input aria-label="Search ideas" id="searchInput" placeholder="Search ideas…" type="search"/>
+<select aria-label="Filter by category" id="categoryFilter">
+<option value="">All categories</option>
+<option>Technology</option><option>Education</option><option>Business</option>
+<option>Community</option><option>Agriculture</option><option>Environment</option><option>Other</option>
+</select>
+</div>
+<div class="ideas-grid" id="ideasGrid"><div class="empty">Connecting to ABRO…</div></div>
+</section>
+<section class="section submit-section" id="submit">
+<div class="section-head"><div><div class="eyebrow">ADD YOUR VOICE</div><h2>Put your idea forward</h2></div></div>
+<p class="section-intro">Submissions are reviewed before they appear publicly. Please keep your description clear and useful.</p>
+<form class="form-card" id="ideaForm">
+<label>Your name <span class="optional">(optional)</span><input maxlength="80" name="name" placeholder="How should we credit you?"/></label>
+<label>Idea title<input maxlength="120" minlength="5" name="title" placeholder="Give your idea a clear title" required=""/></label>
+<label>Category<select name="category" required="">
+<option value="">Choose a category</option><option>Technology</option><option>Education</option>
+<option>Business</option><option>Community</option><option>Agriculture</option><option>Environment</option><option>Other</option>
+</select></label>
+<label>Describe your idea<textarea maxlength="3000" minlength="20" name="description" placeholder="What problem does it address? How could it work?" required="" rows="5"></textarea></label>
+<button class="primary submit-btn" type="submit">Send for review <span>↗</span></button>
+<p class="message" id="formMessage" role="status"></p>
+</form>
+</section>
+<section class="section ai-section" id="abro-agent">
+<div class="ai-intro">
+<div class="eyebrow">ABRO AGENT — v4</div>
+<h2>A warm guide to ABRO.</h2>
+<p class="section-intro">A good conversation can open a door. ABRO Agent — warm, practical, and curious — explains what ABRO is and how it helps: digital solutions and enterprise for social impact, guided by JUP, Just Your Phone. It covers ideas, business services &amp; pricing, the 90-day pilot, partnerships, and contact. It does not replace the forms; it points you to the right one. It can answer in English, and responds in Tigrinya or Amharic when you ask in those languages.</p>
+<div class="ai-capabilities">
+<div class="ai-cap"><strong>What ABRO is</strong><span>Mission, four operational areas, who it serves, and what happens next.</span></div>
+<div class="ai-cap"><strong>Idea help</strong><span>What to write, which category fits, what happens after review.</span></div>
+<div class="ai-cap"><strong>Business support</strong><span>Which service fits your challenge and how scope-based pricing works.</span></div>
+<div class="ai-cap"><strong>Pilot info</strong><span>Who the pilot is for, how Understand → Train → Apply → Measure works.</span></div>
+</div>
+<button class="primary" data-open-ai type="button">Chat with ABRO Agent <span>↗</span></button>
+<p class="privacy-note">Conversations are answered only from ABRO's published information. Chat history is saved on your device (last 20 messages) — use Clear to remove it. Do not share passwords, financial details, or confidential records in chat.</p>
+</div>
+</section>
+<section class="section funding-section" id="funding">
+<div class="section-head"><div><div class="eyebrow">HELP THE WORK CONTINUE</div><h2>Support ideas. Strengthen ABRO.</h2></div><span class="funding-status">SUPPORT CHANNELS IN PREPARATION</span></div>
+<p class="section-intro">ABRO is an independent social innovation and digital enterprise platform being developed to help people share practical ideas, learn, collaborate and turn promising thinking into action. Support can help keep the platform accessible and improve its tools.</p>
+<div class="funding-grid">
+<article class="funding-card"><div class="funding-number">01 / FINANCIAL SUPPORT</div><h3>Help cover the essentials</h3><p>Future voluntary project support may help with hosting, domain costs, data, software tools and platform maintenance.</p><span class="funding-tag">Payment options not active yet</span></article>
+<article class="funding-card"><div class="funding-number">02 / PARTNERSHIPS</div><h3>Build alongside ABRO</h3><p>We welcome conversations with educational institutions, community groups, businesses and organizations interested in digital access, youth ideas and innovation.</p><span class="funding-tag">Partnership discussions welcome</span></article>
+<article class="funding-card"><div class="funding-number">03 / IN-KIND SUPPORT</div><h3>Contribute skills and resources</h3><p>Useful support can include devices, internet access, technical advice, mentorship, training opportunities, design, translation and outreach.</p><span class="funding-tag">Non-cash support can be discussed</span></article>
+</div>
+<div class="funding-use">
+<div><div class="eyebrow">WHERE SUPPORT WOULD GO</div><h3>Clear needs. Responsible use.</h3></div>
+<ul><li>Website hosting, domain and essential maintenance</li><li>Low-data and Android-friendly improvements</li><li>Digital learning resources and collaboration tools</li><li>Small, clearly described community innovation activities</li></ul>
+</div>
+<div class="partnership-area">
+<div class="eyebrow">WORK WITH ABRO</div>
+<h3>Propose a partnership</h3>
+<p class="section-intro">If your organization, business, institution or community group would like to collaborate, share a proposal below. Applications are private and reviewed by the ABRO administrator.</p>
+<form class="form-card partnership-form" id="partnershipForm">
+<label>Organization or business name
+          <input maxlength="150" minlength="2" name="organization_name" placeholder="Organization name" required=""/>
+</label>
+<label>Contact person's name
+          <input maxlength="120" minlength="2" name="contact_person" placeholder="Your full name" required=""/>
+</label>
+<label>Email address
+          <input autocomplete="email" maxlength="254" minlength="5" name="email" placeholder="name@example.com" required="" type="email"/>
+</label>
+<label>Partnership type
+          <select name="partnership_type" required="">
+<option value="">Choose a partnership type</option>
+<option>Strategic Partnership</option><option>Sponsorship</option><option>Funding Support</option>
+<option>Technology Partnership</option><option>Mentorship</option><option>In-kind Support</option><option>Other</option>
+</select>
+</label>
+<label>Website <span class="optional">(optional)</span>
+<input maxlength="500" name="website" placeholder="https://example.com" type="url"/>
+</label>
+<label>Your proposal or message
+          <textarea maxlength="5000" minlength="20" name="proposal" placeholder="Tell us about your organization, the collaboration you have in mind, and how it could work." required="" rows="6"></textarea>
+</label>
+<button class="primary submit-btn" type="submit">Submit partnership proposal <span>↗</span></button>
+<p aria-live="polite" class="message" id="partnershipMessage" role="status"></p>
+<p class="privacy-note">Please do not include passwords, financial account details, identity documents or other sensitive personal information. Submitting this form does not create a formal agreement or guarantee that a partnership will be accepted.</p>
+</form>
+</div>
+<div class="funding-contact-card">
+<div class="eyebrow">CONTACT ABRO</div><h3>Discuss a partnership or offer support</h3>
+<p>For sponsorship enquiries, institutional partnerships, volunteering, mentorship or in-kind contributions, contact ABRO directly:</p>
+<p><a href="mailto:abroplatform20@gmail.com">abroplatform20@gmail.com</a></p>
+</div>
+<div class="funding-disclosure" id="funding-contact">
+<strong>Important transparency notice</strong>
+<p>ABRO is currently an independent project operated by an individual. It is not currently registered as a company, charity or nonprofit organization. This page is an invitation to discuss potential partnerships and in-kind support; it is not a request to transfer money. Financial contributions and payment links are not active. No one should send money to personal accounts claiming to represent ABRO. Payment methods will only be added after the relevant legal, banking and payment-provider requirements have been checked and a clear public accounting process is in place.</p>
+<p>Before any financial support is accepted, ABRO will publish verified payment details, the intended use of funds, any applicable fees, and periodic records of funds received and spent. Contributions will not be described as tax-deductible.</p>
+</div>
+</section>
+<section class="closing">
+<div class="eyebrow">ABRO — ALONGSIDE, TOGETHER</div>
+<h2>Understand the challenge.<br/>Build the solution.</h2>
+<a class="text-link" href="#funding">Explore ways to support ABRO ↗</a>
+</section>
+</main>
+<footer>
+<span>© <span id="year"></span> ABRO — Social Innovation and Digital Enterprise Platform</span>
+<span>Digital solutions and enterprise for social impact.</span>
+<div class="footer-links">
+<a href="#about">About ABRO</a>
+<a href="#privacy">Privacy Policy</a>
+<a href="#guidelines">Community Guidelines</a>
+<a href="mailto:abroplatform20@gmail.com">Contact</a>
+</div>
+</footer>
+<div aria-hidden="true" class="modal" id="adminModal">
+<div class="modal-panel">
+<button aria-label="Close" class="close" id="adminClose">×</button>
+<div class="eyebrow">PRIVATE AREA</div><h2>Administrator</h2>
+<form class="login-form" id="loginForm">
+<label>Email<input autocomplete="username" name="email" required="" type="email"/></label>
+<label>Password<input autocomplete="current-password" name="password" required="" type="password"/></label>
+<button class="primary" type="submit">Sign in</button><p class="message" id="loginMessage" role="status"></p>
+</form>
+<div hidden="" id="adminPanel">
+<div class="admin-top"><p>Signed in as <strong id="adminEmail"></strong></p><button class="secondary" id="logoutBtn">Sign out</button></div>
+<h3>Submissions awaiting review</h3><div class="pending-list" id="pendingList">Loading submissions…</div>
+<h3>All ideas</h3><div class="pending-list" id="allIdeasList"></div>
+<h3>Partnership applications</h3>
+<p class="admin-help">These applications are private. Review each proposal and update its status when appropriate.</p>
+<div class="pending-list" id="partnershipList">Loading partnership applications…</div>
+<h3>Business service enquiries</h3>
+<p class="admin-help">Customer requests are private. Review scope and capacity before making any commitment.</p>
+<div class="pending-list" id="serviceRequestsList">Service enquiries will appear here after the database setup is completed.</div>
+</div>
+</div>
+</div>
+<div class="ai-widget" id="aiWidget">
+<button class="ai-launcher" id="aiLauncher" aria-expanded="false" aria-controls="aiPanel" type="button">
+<span class="ai-launcher-dot"></span><span class="ai-launcher-label">ABRO Agent</span>
+<svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-2.9-.4-4.1-1L3 20l1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+</button>
+<div class="ai-panel" id="aiPanel" hidden role="dialog" aria-label="ABRO Agent chat">
+<div class="ai-panel-head">
+<div><strong>ABRO Agent <span class="ai-version">v4</span></strong><span id="aiStatus"><span class="ai-status-dot"></span>Ready to help</span></div>
+<div class="ai-head-actions"><button class="ai-clear" id="aiClear" aria-label="Clear chat history" type="button">Clear</button><button class="ai-close" id="aiClose" aria-label="Close chat" type="button">×</button></div>
+</div>
+<div class="ai-messages" id="aiMessages" aria-live="polite"></div>
+<div class="ai-chips" id="aiChips">
+<button data-prompt="What is ABRO?" type="button">What is ABRO?</button>
+<button data-prompt="How do I submit an idea?" type="button">How do I submit an idea?</button>
+<button data-prompt="What services does ABRO offer and how does pricing work?" type="button">Services &amp; pricing</button>
+<button data-prompt="Tell me about the 90-day pilot — who is it for?" type="button">90-day pilot</button>
+<button data-prompt="How do I join the pilot as an institution?" type="button">Join the pilot</button>
+<button data-prompt="How do partnerships and support work?" type="button">Partnerships &amp; support</button>
+<button data-prompt="How do I contact ABRO?" type="button">Contact ABRO</button>
+</div>
+<form class="ai-form" id="aiForm">
+<input id="aiInput" maxlength="1200" placeholder="Ask about ideas, services, or the pilot…" autocomplete="off" aria-label="Message ABRO Agent"/>
+<button class="ai-send" type="submit" aria-label="Send">Send</button>
+</form>
+<p class="ai-foot">Answered from ABRO's published info. Do not share confidential records.</p>
+</div>
+</div>
+</body>
+</html>
